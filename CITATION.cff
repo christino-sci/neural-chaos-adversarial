@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+
+message: "If you use this software, please cite it using the metadata below."
+
+title: "Neural Chaos Adversarial"
+
+type: software
+
+authors:
+  - family-names: " Christino Dos Santos"
+    given-names: "Gabriel"
+
+version: "0.1.0"
+
+license: "MIT"
+
+url: "https://github.com/christino-sci/neural-chaos-adversarial"

@@ -2,8 +2,6 @@
 
 # Neural Chaos & Adversarial
 
-### Aprendizado de máquina para previsão de dinâmica caótica — do benchmark sintético à série laser Santa Fe
-
 [![Experimentos: Jupyter](https://img.shields.io/badge/experimentos-Jupyter%20Notebooks-orange?logo=jupyter)](https://jupyter.org/)
 [![Framework: PyTorch](https://img.shields.io/badge/DL-PyTorch-ee4c2c?logo=pytorch&logoColor=white)](https://pytorch.org/)
 [![Licença: MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-blue.svg)](./LICENSE)
@@ -127,7 +125,8 @@ Com a configuração de referência e os dados apresentados no notebook, os tama
 | Rössler | 5.550 | 1.150 | 1.150 |
 | Clifford | 8.350 | 1.750 | 1.750 |
 
-O tamanho da amostra não é idêntico entre os três sistemas: Clifford usa outra quantidade de iterações. Considere isso ao comparar resultados agregados.
+O tamanho da amostra não é idêntico entre os três sistemas: Clifford usa outra quantidade de iterações. 
+Considere isso ao comparar seus resultados agregados.
 
 ## Experimento 2 — Santa Fe Laser, Série A
 
@@ -256,13 +255,13 @@ Os notebooks criam/configuram a pasta `outputs_v5` para artefatos; os arquivos e
 ├── README.md
 ├── LICENSE
 ├── Experimento_Atratores_ML_DL_.ipynb
-└── Experimento_V9_ML_DL_Santa_Fe_Serie_A.ipynb
+└── Experimento_Santa_Fe_A_ML_DL.ipynb
 ```
 
 | Arquivo | Função |
 |---|---|
 | `Experimento_Atratores_ML_DL_.ipynb` | Benchmark sintético com Lorenz, Rössler e mapa de Clifford; comparação ML e análise adversarial DL. |
-| `Experimento_V9_ML_DL_Santa_Fe_Serie_A.ipynb` | Pipeline de previsão com Santa Fe Laser Series A, incluindo preparação temporal, modelos, análise adversarial e opções de rastreamento. |
+| `Experimento_Santa_Fe_A_ML_DL.ipynb` | Pipeline de previsão com Santa Fe Laser Series A, incluindo preparação temporal, modelos, análise adversarial e opções de rastreamento. |
 | `LICENSE` | Termos da licença MIT. |
 
 ## Escopo, limitações e leitura responsável
@@ -288,6 +287,6 @@ Distribuído sob a licença **MIT**. Consulte [`LICENSE`](./LICENSE) para o text
 
 <div align="center">
 
-**Sistemas dinâmicos · séries temporais · ML · DL · robustez adversarial**
+** · Sistemas Dinâmicos · Séries Temporais · ML · DL · Robustez Adversarial · **
 
 </div>

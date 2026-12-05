@@ -287,6 +287,7 @@ Distribuído sob a licença **MIT**. Consulte [`LICENSE`](./LICENSE) para o text
 
 <div align="center">
 
-** · Sistemas Dinâmicos · Séries Temporais · ML · DL · Robustez Adversarial · **
+Sistemas Dinâmicos · Séries Temporais · ML · DL · Robustez Adversarial
+---
 
 </div>
